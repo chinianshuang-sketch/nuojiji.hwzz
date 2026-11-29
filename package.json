@@ -1,0 +1,11 @@
+{
+  "name": "nuojiji-fwd",
+  "version": "1.0.0",
+  "main": "nuojiji-fwd.mjs",
+  "scripts": {
+    "start": "node nuojiji-fwd.mjs"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
